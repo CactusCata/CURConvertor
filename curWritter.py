@@ -1,17 +1,10 @@
-try:
-    import numpy
-except ModuleNotFoundError:
-    print("module 'numpy' is not installed")
-    pip.main(['install', 'numpy'])
+import subprocess
+import sys
 
-try:
-    import cv2
-except ModuleNotFoundError:
-    print("module 'cv2' is not installed")
-    pip.main(['install', 'cv2'])
 
 import numpy as np
 import cv2 as cv
+
 import sys
 import curFileUtils
 from curFileUtils import write
